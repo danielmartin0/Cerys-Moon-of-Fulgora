@@ -3,6 +3,8 @@ Version: 4.25.2
 Date: ????
   Changes:
     - The reactor excavation counter is no longer shown in menu simulations.
+  Locale:
+    - German translation updated.
 ---------------------------------------------------------------------------------------------------
 Version: 4.25.1
 Date: 2026-11-21
