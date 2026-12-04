@@ -73,6 +73,11 @@ function Public.reactor_excavation_check(surface, reactor)
 		end
 
 		reactor.stage = Public.REACTOR_STAGE_ENUM.needs_scaffold
+	elseif script.level.is_simulation then -- Hide the counter in menu simulations
+		if r and r.valid then
+			r.destroy()
+		end
+		reactor.rendering = nil
 	else -- We don't check if they've removed some, as they might never think to remove any
 		if not (r and r.valid) then
 			r = rendering.draw_text({
