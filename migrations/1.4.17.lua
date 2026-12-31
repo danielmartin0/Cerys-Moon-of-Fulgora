@@ -51,7 +51,7 @@ end
 
 if surface.map_gen_settings.height < common.CERYS_RADIUS * 1.5 then
 	game.print(
-		"[CERYS]: Deleting ribbonworld Cerys that was created prior to Cerys v1.4.17. (Ribbonworld support was added in this version.)",
+		{"cerys-moon-of-fulgora-messages.delete-ribbonworld"},
 		{ color = common.WARN_COLOR }
 	)
 	game.delete_surface("cerys")

@@ -437,7 +437,7 @@ function Public.on_gui_opened(event)
 
 		local signal_label = flow.add({
 			type = "label",
-			caption = "Control signal:",
+			caption = {"cerys-moon-of-fulgora-messages.control-signal"},
 			style = "label"
 		})
 		signal_label.style.minimal_width = 110 -- Why is this needed?
